@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Calibrated runtime safety monitors for learned dynamics
+message: If you use this software, please cite it.
+type: software
+authors:
+  - family-names: Atiku
+    given-names: Abdullahi Sani
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
