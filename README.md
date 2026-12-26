@@ -42,4 +42,4 @@ results/       raw per-episode data (gzipped CSV), tables, figures
 ```
 
 ## Author
-Abdullahi Sani Atiku. Built with AI assistance (see the ethics statement). Licence: MIT.
+Abdullahi Sani Atiku. Licence: MIT.
