@@ -1,0 +1,16 @@
+task,condition,alarm_rate,false_before_onset,warned_before_violation,median_delay
+cartpole,nominal,0.0450,0.0000,0.0333,65.0000
+cartpole,mass_x0.7,0.2890,0.0000,0.1250,70.0000
+cartpole,mass_x1.5,0.9720,0.0000,0.1468,61.0000
+cartpole,mass_x2.0,0.9980,0.0000,0.0867,43.0000
+cartpole,friction_0,0.8480,0.0000,0.2353,43.0000
+cartpole,friction_4,0.4250,0.0000,0.0968,115.0000
+cartpole,step_mass_x2.0,0.9790,0.0210,0.3384,47.0000
+pendulum,nominal,0.0400,0.0000,0.0082,82.3333
+pendulum,mass_x0.7,0.0000,0.0000,,
+pendulum,mass_x1.15,1.0000,0.0000,0.0000,47.0000
+pendulum,mass_x1.3,1.0000,0.0000,0.0050,44.0000
+pendulum,mass_x1.5,1.0000,0.0000,0.0080,37.4000
+pendulum,friction_0,0.7120,0.0000,0.0830,77.0000
+pendulum,friction_1.0,0.7610,0.0000,0.3112,92.6000
+pendulum,step_mass_x1.3,1.0000,0.0020,0.0359,33.0000

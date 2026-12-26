@@ -1,0 +1,63 @@
+{
+ "n_train": 19408,
+ "q_off": 7.452328596470728,
+ "q_cl": 4.876518478582571,
+ "q_history": [
+  7.452328596470728,
+  4.963968419699448,
+  4.876518478582571
+ ],
+ "q_obs": 5.947834974306677,
+ "threshold": 2.6310891599660815,
+ "oracle_margin": 0.07331872092694669,
+ "open_coverage": {
+  "nominal": {
+   "mean_only": 0.035,
+   "fixed_0.1": 0.9005,
+   "ensemble": 0.1325,
+   "gauss": 0.82,
+   "conformal": 0.888,
+   "conformal_cl": 0.7925
+  },
+  "mass_x0.7": {
+   "mean_only": 0.029,
+   "fixed_0.1": 0.8845,
+   "ensemble": 0.056,
+   "gauss": 0.511,
+   "conformal": 0.7975,
+   "conformal_cl": 0.66
+  },
+  "mass_x1.5": {
+   "mean_only": 0.011,
+   "fixed_0.1": 0.6715,
+   "ensemble": 0.0165,
+   "gauss": 0.334,
+   "conformal": 0.5245,
+   "conformal_cl": 0.3715
+  },
+  "mass_x2.0": {
+   "mean_only": 0.005,
+   "fixed_0.1": 0.5045,
+   "ensemble": 0.0115,
+   "gauss": 0.207,
+   "conformal": 0.314,
+   "conformal_cl": 0.249
+  },
+  "friction_0": {
+   "mean_only": 0.023,
+   "fixed_0.1": 0.8375,
+   "ensemble": 0.0475,
+   "gauss": 0.574,
+   "conformal": 0.718,
+   "conformal_cl": 0.57
+  },
+  "friction_4": {
+   "mean_only": 0.036,
+   "fixed_0.1": 0.687,
+   "ensemble": 0.054,
+   "gauss": 0.4795,
+   "conformal": 0.7235,
+   "conformal_cl": 0.5635
+  }
+ }
+}
